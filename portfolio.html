@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="greeting">Welcome!</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="modeBtn">Toggle Dark/Light</button>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="images/MyPhoto.png" alt="My Photo">
+            <p>
+                Hi! I am <b>Muhammad Hamza Siddiqui</b>, a passionate Computer Science student at FAST.
+                I love web development, programming and building creative projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skill-bar">
+            <p>C++</p>
+            <div class="bar"><span data-level="90"></span></div>
+        </div>
+        <div class="skill-bar">
+            <p>HTML/CSS</p>
+            <div class="bar"><span data-level="80"></span></div>
+        </div>
+        <div class="skill-bar">
+            <p>JavaScript</p>
+            <div class="bar"><span data-level="70"></span></div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project" onclick="toggleDetails(this)">
+            <h3>Project 1 – Bus Optimization System</h3>
+            <p class="details">A C-based simulation that optimizes seating for university buses.</p>
+        </div>
+
+        <div class="project" onclick="toggleDetails(this)">
+            <h3>Project 2 – EduSync Portal</h3>
+            <p class="details">A teacher-student GPA portal built using C++ OOP.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm" onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
